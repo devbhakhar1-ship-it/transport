@@ -11,8 +11,8 @@ import {
   Alert,
 } from 'react-native';
 import { useRouter } from 'expo-router';
-import { useAuthStore } from '../stores/authStore';
-import { lightColors } from '../theme/colors';
+import { useAuthStore } from '../../stores/authStore';
+import { lightColors } from '../../theme/colors';
 
 export default function LoginScreen() {
   const [mobile, setMobile] = useState('');
